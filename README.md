@@ -1,14 +1,15 @@
 # nativecoin-cpp
 
-The goal of nativecoin-cpp was to explore how a blockchain uses proof of work. The 2018 C++14 prototype remains unfinished. The project did not launch a currency.
+nativecoin-cpp is an unfinished C++14 prototype from 2018 that explores how a blockchain uses proof of work.
 
-The [GitHub repository](https://github.com/icedac/nativecoin-cpp) contains the source code, a Visual Studio 2015 solution and unit tests. The project code is available under the [MIT License](https://github.com/icedac/nativecoin-cpp/blob/master/LICENSE).
+The [GitHub repository](https://github.com/icedac/nativecoin-cpp) contains the source code and a Visual Studio 2015 solution. The project code is available under the [MIT License](https://github.com/icedac/nativecoin-cpp/blob/master/LICENSE).
 
 ## Original toolset
 
 - C++14 and the Guidelines Support Library (GSL)
 - OpenSSL for SHA-256 and ECDSA
-- Asio for REST and peer-to-peer networking
+
+Asio was planned for a REST API and peer-to-peer networking.
 
 ## References
 
