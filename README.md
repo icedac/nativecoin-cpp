@@ -1,23 +1,17 @@
+# nativecoin-cpp
 
-[![GitHub license](https://img.shields.io/github/license/icedac/potio.svg?style=flat-square)](./LICENSE)
-[![Twitter](https://img.shields.io/twitter/url/https/github.com/icedac/nativecoin-cpp.svg?style=social)](https://twitter.com/intent/tweet?text=&url=https%3A%2F%2Fgithub.com%2Ficedac%2Fnativecoin-cpp)
+nativecoin-cpp is an unfinished C++14 prototype from 2018 that explores how a blockchain uses proof of work.
 
+The [GitHub repository](https://github.com/icedac/nativecoin-cpp) contains the source code and a Visual Studio 2015 solution. The project code is available under the [MIT License](https://github.com/icedac/nativecoin-cpp/blob/master/LICENSE).
 
+## Original toolset
 
-# [WORK-IN-PROGRESS] nativecoin-cpp
-- NativeCoin implementation in c++
+- C++14 and the Guidelines Support Library (GSL)
+- OpenSSL for SHA-256 and ECDSA
 
-## toolset
-- c++14/gsl
-- openssl: sha256, ECDSA
-- asio: RESTapi/p2p protocols
+Asio was planned for a REST API and peer-to-peer networking.
 
+## References
 
-## feature
-- blockchain
-- proof of work
-
-## reference
-- nativecoin : https://lhartikk.github.io/
-- nativechain : https://medium.com/@lhartikk/a-blockchain-in-200-lines-of-code-963cc1cc0e54
-
+- [Naivecoin](https://lhartikk.github.io/)
+- [A blockchain in 200 lines of code](https://medium.com/@lhartikk/a-blockchain-in-200-lines-of-code-963cc1cc0e54)

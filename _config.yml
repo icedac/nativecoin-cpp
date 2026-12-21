@@ -1,1 +1,16 @@
 theme: jekyll-theme-cayman
+title: nativecoin-cpp
+tagline: Unfinished C++14 blockchain prototype
+description: Source code, tools and references for nativecoin-cpp, an unfinished C++14 blockchain experiment from 2018.
+url: https://icedac.github.io
+baseurl: /nativecoin-cpp
+
+titles_from_headings:
+  strip_title: true
+readme_index:
+  remove_originals: true
+exclude:
+  - deps
+  - project
+  - src
+  - test
